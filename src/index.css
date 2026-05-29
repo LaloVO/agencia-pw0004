@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 20% 98%;
+    --foreground: 310 23% 15%;
+
+    --card: 36 20% 98%;
+    --card-foreground: 310 23% 15%;
+
+    --popover: 36 20% 98%;
+    --popover-foreground: 310 23% 15%;
+
+    --primary: 310 23% 19%; /* Royal Plum #3E273A */
+    --primary-foreground: 36 20% 98%;
+
+    --secondary: 36 34% 54%; /* Satin Gold #C5A880 */
+    --secondary-foreground: 36 20% 98%;
+
+    --muted: 36 15% 92%;
+    --muted-foreground: 310 10% 40%;
+
+    --accent: 36 34% 54%; /* Satin Gold */
+    --accent-foreground: 36 20% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 310 10% 88%;
+    --input: 310 10% 88%;
+    --ring: 36 34% 54%;
+
+    --radius: 0.75rem;
+
+    /* Custom luxury tokens */
+    --luxury-cream: 36 20% 98%;
+    --luxury-black: 310 23% 10%;
+    --luxury-gold: 36 34% 54%;
+    --luxury-green: 310 23% 19%; /* Mapped to Royal Plum */
+    --luxury-white: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(180deg, transparent 0%, hsl(310 23% 10% / 0.6) 100%);
+    --gradient-card: linear-gradient(180deg, transparent 0%, hsl(310 23% 10% / 0.7) 100%);
+
+    /* Shadows */
+    --shadow-elegant: 0 10px 40px -10px hsl(310 23% 10% / 0.15);
+    --shadow-card: 0 4px 20px -4px hsl(310 23% 10% / 0.1);
+
+    --sidebar-background: 36 20% 98%;
+    --sidebar-foreground: 310 23% 15%;
+    --sidebar-primary: 310 23% 19%;
+    --sidebar-primary-foreground: 36 20% 98%;
+    --sidebar-accent: 36 15% 92%;
+    --sidebar-accent-foreground: 310 23% 15%;
+    --sidebar-border: 310 10% 88%;
+    --sidebar-ring: 36 34% 54%;
+  }
+
+  .dark {
+    --background: 310 23% 10%;
+    --foreground: 36 20% 98%;
+
+    --card: 310 23% 14%;
+    --card-foreground: 36 20% 98%;
+
+    --popover: 310 23% 14%;
+    --popover-foreground: 36 20% 98%;
+
+    --primary: 36 34% 54%; /* In dark mode, primary is gold for high contrast */
+    --primary-foreground: 310 23% 10%;
+
+    --secondary: 310 23% 19%;
+    --secondary-foreground: 36 20% 98%;
+
+    --muted: 310 20% 18%;
+    --muted-foreground: 36 15% 75%;
+
+    --accent: 36 34% 54%;
+    --accent-foreground: 310 23% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 310 20% 18%;
+    --input: 310 20% 18%;
+    --ring: 36 34% 54%;
+
+    --sidebar-background: 310 23% 10%;
+    --sidebar-foreground: 36 20% 98%;
+    --sidebar-primary: 36 34% 54%;
+    --sidebar-primary-foreground: 310 23% 10%;
+    --sidebar-accent: 310 20% 18%;
+    --sidebar-accent-foreground: 36 20% 98%;
+    --sidebar-border: 310 20% 18%;
+    --sidebar-ring: 36 34% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+
+  ::selection {
+    @apply bg-primary text-primary-foreground;
+  }
+}
+
+@layer components {
+  .luxury-container {
+    @apply max-w-[90rem] mx-auto px-6 md:px-12;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer utilities {
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Reveal animations */
+  .reveal-up {
+    @apply opacity-0 translate-y-[60px] transition-all duration-[1200ms];
+    transition-timing-function: cubic-bezier(0.2, 1, 0.3, 1);
+  }
+
+  .reveal-active {
+    @apply opacity-100 translate-y-0;
+  }
+
+  /* Line reveal */
+  .line-reveal {
+    @apply w-0 transition-all duration-[1500ms];
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .line-reveal.active {
+    @apply w-full;
+  }
+
+  /* Mask reveal */
+  .mask-overlay {
+    @apply absolute inset-0 bg-background z-[2] transition-transform duration-[1200ms];
+    transition-timing-function: cubic-bezier(0.77, 0, 0.175, 1);
+    transform-origin: bottom;
+  }
+
+  .mask-reveal .mask-overlay {
+    transform: translateY(-100%);
+  }
+
+  /* Hover effects */
+  .hover-lift {
+    @apply transition-transform duration-500;
+  }
+
+  .hover-lift:hover {
+    @apply -translate-y-1;
+  }
+
+  .image-zoom {
+    @apply transition-transform;
+    transition-duration: 1500ms;
+  }
+
+  .group:hover .image-zoom {
+    @apply scale-105;
+  }
+}
