@@ -116,7 +116,7 @@ export interface Agent {
 export const agents: Agent[] = [
   {
     id: '1',
-    name: 'María González',
+    name: 'Asesor Demo',
     role: 'Directora de Ventas',
     image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=2576&auto=format&fit=crop',
     sales: 156,

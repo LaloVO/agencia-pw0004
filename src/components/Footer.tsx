@@ -4,7 +4,7 @@ import { useSiteUser } from '@/hooks/useSiteUser';
 
 const Footer = () => {
   const { user } = useSiteUser();
-  const phone = user?.telefono_usuario || '8445404030';
+  const phone = user?.telefono_usuario || '5210000000000';
   const whatsappUrl = `https://wa.me/52${phone.replace(/[^0-9]/g, '')}`;
 
   return (
@@ -19,7 +19,7 @@ const Footer = () => {
           <div className="space-y-6">
             <Link to="/" className="flex flex-col items-start">
               <span className="font-serif text-2xl md:text-3xl tracking-tight leading-none text-white font-medium">
-                Bere González
+                Asesor Demo
               </span>
               <span className="text-[10px] tracking-[0.25em] text-[#C5A880] uppercase mt-0.5">
                 REAL ESTATE
@@ -63,13 +63,13 @@ const Footer = () => {
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-[#C5A880]" />
                 <a href={`tel:${phone}`} className="hover:text-white transition-colors">
-                  844 540 4030
+                  521 000 000 0000
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-[#C5A880]" />
-                <a href="mailto:gg_bere1@icloud.com" className="hover:text-white transition-colors">
-                  gg_bere1@icloud.com
+                <a href="mailto:contacto@agencia.com" className="hover:text-white transition-colors">
+                  contacto@agencia.com
                 </a>
               </li>
             </ul>
@@ -80,7 +80,7 @@ const Footer = () => {
             <h4 className="text-[11px] uppercase tracking-widest text-[#C5A880] font-sans font-semibold">Redes Sociales</h4>
             <div className="flex gap-4">
               <a
-                href="https://www.instagram.com/bgrealestate1"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-8 h-8 rounded-full border border-white/10 hover:border-[#C5A880] hover:text-[#C5A880] flex items-center justify-center transition-all duration-300"
@@ -89,7 +89,7 @@ const Footer = () => {
                 <Instagram className="w-4 h-4" />
               </a>
               <a
-                href="https://www.facebook.com/profile.php?id=61582573082903"
+                href="#"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-8 h-8 rounded-full border border-white/10 hover:border-[#C5A880] hover:text-[#C5A880] flex items-center justify-center transition-all duration-300"
@@ -110,7 +110,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-16 pt-8 border-t border-white/5 text-[10px] text-white/40 uppercase tracking-widest flex flex-col sm:flex-row justify-between items-center gap-4 font-sans">
-          <span>© 2026 Bere González Real Estate — Todos los derechos reservados.</span>
+          <span>© 2026 Asesor Demo Real Estate — Todos los derechos reservados.</span>
           <span>Desarrollado con Elegancia & Conexión CBF</span>
         </div>
       </div>

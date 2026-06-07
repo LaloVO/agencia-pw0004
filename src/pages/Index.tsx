@@ -11,10 +11,10 @@ const Index = () => {
   return (
     <>
       <Helmet>
-        <title>Bere González — Real Estate | Saltillo & Coahuila</title>
+        <title>Asesor Demo — Real Estate | Saltillo & Coahuila</title>
         <meta
           name="description"
-          content="Compra, venta o renta de propiedades residenciales y comerciales en Saltillo con Bere González. Asesoría de confianza, experiencia y eslogan verificado."
+          content="Compra, venta o renta de propiedades residenciales y comerciales en Saltillo con Asesor Demo. Asesoría de confianza, experiencia y eslogan verificado."
         />
       </Helmet>
 

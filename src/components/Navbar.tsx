@@ -77,7 +77,7 @@ const Navbar = () => {
             className="flex flex-col items-start z-50"
           >
             <span className={`font-serif text-xl md:text-2xl tracking-tight leading-none ${textClasses} transition-colors duration-300 font-medium`}>
-              Bere González
+              Asesor Demo
             </span>
             <span className={`text-[9px] tracking-[0.25em] uppercase font-sans mt-0.5 ${isScrolled ? 'text-[#C5A880]' : isHomePage ? 'text-white/80' : 'text-[#C5A880]'} transition-colors duration-300`}>
               REAL ESTATE
@@ -142,7 +142,7 @@ const Navbar = () => {
         <div className="space-y-12">
           <div className="flex justify-between items-center">
             <div className="flex flex-col">
-              <span className="font-serif text-lg tracking-tight font-medium">Bere González</span>
+              <span className="font-serif text-lg tracking-tight font-medium">Asesor Demo</span>
               <span className="text-[8px] tracking-[0.25em] text-[#C5A880] uppercase mt-0.5">REAL ESTATE</span>
             </div>
             <button
@@ -169,8 +169,8 @@ const Navbar = () => {
 
         <div className="space-y-4">
           <p className="text-[10px] uppercase tracking-widest text-white/50 font-sans">Contacto Directo</p>
-          <a href="tel:8445404030" className="block text-sm font-sans font-medium text-white/90 hover:text-[#C5A880]">844 540 4030</a>
-          <a href="mailto:gg_bere1@icloud.com" className="block text-sm font-sans font-medium text-white/90 hover:text-[#C5A880]">gg_bere1@icloud.com</a>
+          <a href="tel:5210000000000" className="block text-sm font-sans font-medium text-white/90 hover:text-[#C5A880]">521 000 000 0000</a>
+          <a href="mailto:contacto@agencia.com" className="block text-sm font-sans font-medium text-white/90 hover:text-[#C5A880]">contacto@agencia.com</a>
           <Link
             to="/solicita-inmueble"
             onClick={() => setIsMobileMenuOpen(false)}

@@ -11,7 +11,7 @@ export default function SolicitaInmueble() {
   return (
     <>
       <Helmet>
-        <title>Búsqueda Inteligente | Bere González — Real Estate</title>
+        <title>Búsqueda Inteligente | Asesor Demo — Real Estate</title>
         <meta
           name="description"
           content="Completa nuestra solicitud inteligente de 6 pasos para encontrar tu propiedad ideal en Saltillo. Evaluamos tu estilo de vida para una recomendación perfecta."
@@ -39,7 +39,7 @@ export default function SolicitaInmueble() {
               Búsqueda Inteligente Inmobiliaria
             </h1>
             <p className="font-sans text-xs md:text-sm text-[#3E273A]/70 max-w-2xl mx-auto leading-relaxed font-light">
-              Cuéntanos sobre tu rutina de vida, presupuesto y expediente de compra o renta. Bere González buscará y filtrará las mejores residencias en Saltillo para ti de forma personalizada.
+              Cuéntanos sobre tu rutina de vida, presupuesto y expediente de compra o renta. Asesor Demo buscará y filtrará las mejores residencias en Saltillo para ti de forma personalizada.
             </p>
           </div>
 

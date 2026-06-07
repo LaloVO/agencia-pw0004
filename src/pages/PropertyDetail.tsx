@@ -18,9 +18,9 @@ const PropertyDetail = () => {
     enabled: !!id,
   });
 
-  const whatsappNumber = user?.telefono_usuario?.replace(/\D/g, '') || '8445404030';
+  const whatsappNumber = user?.telefono_usuario?.replace(/\D/g, '') || '5210000000000';
   const whatsappMsg = property
-    ? encodeURIComponent(`Hola Bere, me interesa la propiedad "${property.nombre}" (ID: ${property.id}). ¿Me podrías dar más información?`)
+    ? encodeURIComponent(`Hola Asesor Demo, me interesa la propiedad "${property.nombre}" (ID: ${property.id}). ¿Me podrías dar más información?`)
     : '';
   const whatsappUrl = `https://wa.me/52${whatsappNumber}?text=${whatsappMsg}`;
 
@@ -68,7 +68,7 @@ const PropertyDetail = () => {
   return (
     <>
       <Helmet>
-        <title>{property.nombre} | Bere González — Real Estate</title>
+        <title>{property.nombre} | Asesor Demo — Real Estate</title>
         <meta name="description" content={property.descripcion ?? property.nombre} />
       </Helmet>
 
@@ -226,7 +226,7 @@ const PropertyDetail = () => {
                   {user?.imagen_perfil_usuario ? (
                     <img
                       src={user.imagen_perfil_usuario}
-                      alt="Bere González"
+                      alt="Asesor Demo"
                       className="w-12 h-12 rounded-full object-cover shadow-sm border border-white/50"
                     />
                   ) : (
@@ -235,7 +235,7 @@ const PropertyDetail = () => {
                     </div>
                   )}
                   <div>
-                    <p className="font-serif font-bold text-[#3E273A] text-base leading-tight">Bere González</p>
+                    <p className="font-serif font-bold text-[#3E273A] text-base leading-tight">Asesor Demo</p>
                     <p className="font-sans text-[10px] text-[#C5A880] uppercase tracking-widest font-semibold mt-0.5">Asesora Inmobiliaria</p>
                   </div>
                 </div>

@@ -49,7 +49,7 @@ const AsymmetricEditorial = () => {
           <div className="relative aspect-[3/4] rounded-3xl overflow-hidden shadow-elegant border border-white/40 bg-[#3E273A]/5 z-10">
             <img
               src={profileImage}
-              alt="Bere González - Asesora Inmobiliaria"
+              alt="Asesor Demo - Asesora Inmobiliaria"
               className="w-full h-full object-cover object-center filter grayscale-[15%] transition-transform duration-[2000ms] hover:scale-105"
             />
             {/* Soft dark vignette */}

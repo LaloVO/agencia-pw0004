@@ -62,7 +62,7 @@ const MapPage = () => {
   return (
     <>
       <Helmet>
-        <title>Explorar Propiedades — Mapa Interactivo | Bere González</title>
+        <title>Explorar Propiedades — Mapa Interactivo | Asesor Demo</title>
         <meta
           name="description"
           content="Explora el inventario de propiedades residenciales y comerciales en Saltillo en nuestro mapa dinámico interactivo."

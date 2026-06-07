@@ -19,7 +19,7 @@ const ScriptStoneBio = () => {
     return () => observer.disconnect();
   }, []);
 
-  const phone = user?.telefono_usuario || '8445404030';
+  const phone = user?.telefono_usuario || '5210000000000';
   const profileImage = user?.imagen_perfil_usuario || 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop';
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -30,7 +30,7 @@ const ScriptStoneBio = () => {
     }
     setIsSubmitting(true);
     setTimeout(() => {
-      toast.success('¡Mensaje enviado con éxito! Bere se pondrá en contacto contigo a la brevedad.');
+      toast.success('¡Mensaje enviado con éxito! Asesor Demo se pondrá en contacto contigo a la brevedad.');
       setFormData({ name: '', email: '', phone: '', message: '' });
       setIsSubmitting(false);
     }, 1500);
@@ -68,7 +68,7 @@ const ScriptStoneBio = () => {
 
             <div className="space-y-6 font-sans text-sm md:text-base text-[#3E273A]/80 font-light leading-relaxed">
               <p>
-                Soy Bere González, especialista en asesoría inmobiliaria de alta gama en Saltillo, Coahuila. Entiendo que la adquisición o venta de una propiedad representa uno de los hitos financieros y personales más significativos de tu vida.
+                Soy Asesor Demo, especialista en asesoría inmobiliaria de alta gama en Saltillo, Coahuila. Entiendo que la adquisición o venta de una propiedad representa uno de los hitos financieros y personales más significativos de tu vida.
               </p>
               <p>
                 Mi filosofía de trabajo radica en ofrecer un servicio impecable basado en la confianza absoluta, la transparencia rigurosa y un análisis detallado del mercado local. No solo te sugiero propiedades; te acompaño a diseñar tu futuro con seguridad e inteligencia.
@@ -81,7 +81,7 @@ const ScriptStoneBio = () => {
                 <Phone className="w-5 h-5 text-[#C5A880]" />
                 <div>
                   <p className="font-semibold text-[#3E273A]/60 uppercase tracking-widest text-[9px]">Llamar Directo</p>
-                  <a href={`tel:${phone}`} className="font-bold text-[#3E273A] hover:text-[#C5A880]">844 540 4030</a>
+                  <a href={`tel:${phone}`} className="font-bold text-[#3E273A] hover:text-[#C5A880]">521 000 000 0000</a>
                 </div>
               </div>
 
@@ -89,7 +89,7 @@ const ScriptStoneBio = () => {
                 <Mail className="w-5 h-5 text-[#C5A880]" />
                 <div>
                   <p className="font-semibold text-[#3E273A]/60 uppercase tracking-widest text-[9px]">Correo</p>
-                  <a href="mailto:gg_bere1@icloud.com" className="font-bold text-[#3E273A] hover:text-[#C5A880] break-all">gg_bere1@icloud.com</a>
+                  <a href="mailto:contacto@agencia.com" className="font-bold text-[#3E273A] hover:text-[#C5A880] break-all">contacto@agencia.com</a>
                 </div>
               </div>
 
